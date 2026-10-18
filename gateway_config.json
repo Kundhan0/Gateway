@@ -1,0 +1,27 @@
+{
+  "active_category": "coding",
+  "active_model": "gemini-3-flash-preview",
+  "active_provider": "gemini",
+  "custom_fallback_order": [
+    {
+      "provider": "gemini",
+      "model": "gemini-3-flash-preview"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-flash-lite-latest"
+    },
+    {
+      "provider": "openrouter",
+      "model": "poolside/laguna-s-2.1:free"
+    },
+    {
+      "provider": "openrouter",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  ]
+}
