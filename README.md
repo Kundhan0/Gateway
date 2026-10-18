@@ -46,3 +46,4 @@ Open your browser at **`http://127.0.0.1:8000`**.
 
 ## 🔒 Security Note
 Never commit your `.env` file to any public or private repository. The repository includes a preconfigured `.gitignore` that prevents your secret keys from ever being tracked.
+"# Gateway" 
