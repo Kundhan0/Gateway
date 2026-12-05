@@ -112,7 +112,7 @@ Run `install_startup.ps1` in PowerShell (update the folder path inside the scrip
 
 ## 3. Linux Setup & Connection
 
-> Note: `start_gateway.bat` and `install_startup.ps1` are Windows scripts and do not run on Linux. Use `.venv` and `systemd` below.
+> Note: `start_gateway.bat` and `install_startup.ps1` are Windows scripts. On Linux, use **`start_gateway.sh`** (with `.venv`) and `systemd` below.
 
 ### A. Install Dependencies & Run Gateway
 
@@ -121,8 +121,16 @@ chmod 600 .env
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python backend.py
 ```
+
+Start the Gateway using **`start_gateway.sh`** or directly with Python:
+
+```bash
+chmod +x start_gateway.sh
+./start_gateway.sh
+```
+
+*(Or run `./.venv/bin/python backend.py` directly.)*
 
 #### Permanent Auto-Start on Linux (`systemd --user`)
 
